@@ -1,6 +1,6 @@
 # Hi, I'm Piotr
 
-I'm a data and analytics engineer based in Poland. I build data pipelines, dbt models and automations, mostly with Python, SQL and BigQuery. Before this I worked at Railsware on Coupler.io and Mailtrap.
+I'm a data and analytics engineer based in Poland. I build data pipelines, models and automations, mostly with Python, SQL and BigQuery. Before this I worked at Railsware on Coupler.io and Mailtrap.
 
 ## Projects
 
