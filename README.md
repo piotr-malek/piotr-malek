@@ -4,7 +4,7 @@ I'm a data and analytics engineer based in Poland. I build data pipelines, model
 
 ## Projects
 
-**[Atlas of Why](https://github.com/piotr-malek/atlas-of-why)** · [live site](https://piotr-malek.github.io/atlas-of-why/)<br>
+**[Atlas of Why](https://github.com/piotr-malek/atlas-of-why)** · [live site](https://atlasofwhy.org/)<br>
 Short stories about why places in Asia look the way they do. Every factual sentence traces back to a quote in a source, and live data panels show the rivers, rain and satellite views behind it.<br>
 *Python, dbt, DuckDB, GitHub Actions, Astro, LLMs*
 
