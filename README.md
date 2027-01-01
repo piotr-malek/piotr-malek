@@ -5,8 +5,8 @@ I'm a data and analytics engineer based in Poland. I build data pipelines, model
 ## Projects
 
 **[Atlas of Why](https://github.com/piotr-malek/atlas-of-why)** · [live site](https://atlasofwhy.org/)<br>
-Short stories about why places in Asia look the way they do. Every factual sentence traces back to a quote in a source, and live data panels show the rivers, rain and satellite views behind it.<br>
-*Python, dbt, DuckDB, GitHub Actions, Astro, LLMs*
+Stories about why people in Asia live with nature the way they do, AI-generated and human-approved. A local LLM (Gemma) reads the sources, Claude writes and fact-checks, and I review every story before it goes live. Factual claims link to a quote in their source, and data panels show recent rain and river levels.<br>
+*Python, dbt, DuckDB, GitHub Actions, Astro, Claude, Ollama (Gemma)*
 
 **[Disaster Predictor](https://github.com/piotr-malek/disaster-predictor)** · [dashboard screenshot](https://github.com/piotr-malek/disaster-predictor/blob/main/docs/dashboard.png)<br>
 Scores flood, fire, drought and landslide risk for 250 regions from satellite and weather data, and explains each warning in plain language.<br>
